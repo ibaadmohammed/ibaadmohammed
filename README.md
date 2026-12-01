@@ -152,7 +152,7 @@ The platform combines **donor management, emergency blood alerts, appointment sc
 
 **🛠️ Tech Stack**
 
-`React` `Typescript` `JavaScript` `Node.js` `Express.js` `Leaflet` `Chart.js` `JSON`
+`React` `Typescript` `JavaScript` `Node.js` `Express.js` `Leaflet` `Chart.js`
 
 🔗 [Live Demo](https://blood-bridge-kappa-lilac.vercel.app/) · [GitHub Repository](https://github.com/ibaadmohammed/BloodBridge)
 
