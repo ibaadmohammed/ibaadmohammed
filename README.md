@@ -131,7 +131,7 @@ It combines **AI-assisted issue understanding, geospatial visualization, intelli
 
 `Next.js` `React` `TypeScript` `PostgreSQL` `Leaflet` `AI/ML`
 
-🔗 [Live Demo](https://civicos-web.vercel.app/) · [GitHub Repository](https://github.com/ibaadmohammed/civicos)
+🔗 [Live Demo](https://civicos-web.vercel.app/) · [GitHub Repository](https://github.com/ibaadmohammed/civic-os)
 
 ---
 
