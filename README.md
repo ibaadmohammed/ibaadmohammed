@@ -29,7 +29,7 @@
 - ⚛️ Building modern, responsive applications using **React.js, TypeScript, Node.js and Express.js**.
 - 🤖 Exploring **Machine Learning, Data Science, Artificial Intelligence and Internet Of Things**.
 - 🧠 Practicing Data Structures & Algorithms on **LeetCode and GeeksforGeeks**.
-- 💼 Completed an **AI-Driven Software Development Internship** at Pantech Solutions India Pvt. Ltd. × SVNIT Surat.
+- 💼 Completed an **AI-Driven Software Development Internship** at Pantech Solutions India Pvt. Ltd. × SVNIT Surat and **AI Web Development Internship** at InAmigos Foundation
 - 🏆 Shortlisted in the **Top 30 among 600+ teams** at Hack Revolution 2025.
 - 🚀 Passionate about developing practical solutions through technology.
 - 🤝 Open to internships, collaborations and entry-level opportunities.
@@ -131,7 +131,7 @@ It combines **AI-assisted issue understanding, geospatial visualization, intelli
 
 `Next.js` `React` `TypeScript` `PostgreSQL` `Leaflet` `AI/ML`
 
-🔗 [Live Demo](https://civicos-web.vercel.app/) · [GitHub Repository](https://github.com/ibaadmohammed/CIVICOS)
+🔗 [Live Demo](https://civicos-web.vercel.app/) · [GitHub Repository](https://github.com/ibaadmohammed/civicos)
 
 ---
 
@@ -200,7 +200,7 @@ Pantech Solutions India Pvt. Ltd. × SVNIT Surat
 
 InAmigos Foundation
 
-📅 November 2026 – Present
+📅 November 2026 – December 2026
 
 - Developing responsive web applications using modern frontend technologies and AI-assisted development tools.
 - Applying AI-driven approaches to website development, UI/UX enhancement and practical software development tasks.
