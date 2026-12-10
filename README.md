@@ -99,10 +99,10 @@
 ![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)
 ![PyFiglet](https://img.shields.io/badge/PyFiglet-3776AB?style=for-the-badge&logo=python&logoColor=white)
 [![Windsurf](https://img.shields.io/badge/Windsurf-IDE-00A6FF?style=for-the-badge&logo=codeium&logoColor=white)](https://windsurf.com/)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://npm.com/)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com/)
-![VSCodium](https://img.shields.io/badge/Code%20Editor-VSCodium-2F80ED?logo=vscodium&logoColor=white)
+[![VSCodium](https://img.shields.io/badge/Editor-VSCodium-2F80ED?logo=vscodium&logoColor=white)](https://vscodium.com/)
 
 **☁️ Cloud &  Deployment**
 
